@@ -1,0 +1,1 @@
+Programmer one-liner for make.fun bounty u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802: "My standup ran so long the sprint ended, the roadmap retired, and the bug I was describing fixed itself out of boredom."
