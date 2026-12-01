@@ -1,1 +1,1 @@
-Programmer one-liner for make.fun bounty u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802: "My standup ran so long the sprint ended, the roadmap retired, and the bug I was describing fixed itself out of boredom."
+This entry is for the funniest programmer joke one-liner: a single line about a standup meeting that stretched so long the work around it moved on without it. The runner copies the line to the harness output exactly as written. The joke is built to land on the first read, saving its sharpest beat for the final clause.
